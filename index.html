@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gluco6 – The Smarter Way to Manage Blood Sugar</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        margin: 0;
+        padding: 0;
+        line-height: 1.5;
+      }
+
+      ul,
+      ol {
+        list-style: none; /* remove os marcadores ou números */
+        margin: 0; /* tira espaçamento externo */
+        padding: 0; /* tira espaçamento interno */
+      }
+      .container {
+        background: #fff;
+        padding: 30px;
+        max-width: 900px;
+        margin: 40px auto;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+      h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+      h2 {
+        font-size: 1.8em;
+        color: #555;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 1.1em;
+        color: #333;
+        margin-bottom: 20px;
+      }
+      ul {
+        text-align: left;
+        margin: 20px auto;
+        padding-left: 20px;
+        max-width: 700px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      img.banner {
+        max-width: 100%;
+        max-height: 300px; /* altura máxima */
+        height: auto;
+        border-radius: 10px;
+        margin: 0 auto 20px;
+        display: block;
+      }
+
+      img.product {
+        max-width: 300px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+      }
+
+      a.button {
+        display: inline-block;
+        padding: 20px 60px;
+        background: linear-gradient(90deg, #ff5722, #ff7043);
+        color: #fff;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 1.5em;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        transition: transform 0.2s, background 0.3s;
+      }
+      a.button:hover {
+        background: linear-gradient(90deg, #ff7043, #ff5722);
+        transform: scale(1.05);
+      }
+
+      .fixed-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 999;
+      }
+
+      /* Promoção mais impactante */
+      .promotion {
+        background: linear-gradient(90deg, #ffe0b2, #ffcc80);
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 12px;
+        max-width: 800px;
+        font-size: 1.3em;
+        font-weight: bold;
+        color: #e65100;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.03);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      .faq {
+        text-align: left;
+        max-width: 700px;
+        margin: 40px auto;
+      }
+      .faq h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .faq h3 {
+        cursor: pointer;
+        margin-bottom: 15px;
+        font-size: 1.2em;
+        font-weight: bold;
+      }
+      .faq p {
+        display: none;
+        padding-left: 15px;
+        margin-bottom: 20px;
+      }
+
+      /* Mobile Adjustments */
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 2em;
+        }
+        h2 {
+          font-size: 1.4em;
+        }
+        p,
+        ul li {
+          font-size: 1em;
+        }
+        .faq h3 {
+          font-size: 1em;
+          margin-bottom: 15px;
+        }
+        .faq p {
+          font-size: 0.95em;
+          margin-bottom: 20px;
+        }
+        img.product {
+          max-width: 80%;
+        }
+        .container {
+          padding: 20px;
+          margin: 20px;
+        }
+
+        .faq {
+          max-width: 700px;
+          margin: 0 auto 40px auto;
+          text-align: center;
+          padding-bottom: 140px; /* espaço maior para botão fixo */
+        }
+        .faq h3,
+        .faq p {
+          text-align: left;
+        }
+
+        .fixed-button {
+          position: fixed;
+          bottom: 120px;
+          left: 50%;
+          transform: translateX(-50%);
+          z-index: 999;
+          width: calc(100% - 40px);
+          max-width: 220px;
+        }
+        .fixed-button a.button {
+          display: block;
+          width: 100%;
+          padding: 12px 0;
+          font-size: 1.2em;
+          text-align: center;
+          border-radius: 10px;
+        }
+
+        .promotion {
+          padding: 25px 15px;
+          font-size: 1.1em;
+          text-align: center;
+          margin: 20px auto;
+        }
+      }
+
+      /* Footer Privacy Link */
+      footer {
+        text-align: center;
+        margin: 40px 0;
+        font-size: 0.9em;
+        color: #555;
+      }
+      footer a {
+        color: #ff5722;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="https://res.cloudinary.com/deocq6es3/image/upload/v1757026660/showcase_cvbpzl.png"
+        alt="Gluco 6 Banner"
+        class="banner"
+      />
+
+      <h1>Gluco6</h1>
+      <h2>A Natural Breakthrough for Smarter Blood Sugar Support</h2>
+
+      <div class="promotion">
+        Every 6 Bottle or 3 Bottle Order Gets Free Shipping Too!
+      </div>
+
+      <p>Here’s What Gluco6™ Does for You:</p>
+      <ul>
+        <li>
+          ✅ Supports GLUT-4 Function: Keeps receptors working efficiently
+        </li>
+        <li>✅ Balances Blood Sugar: Smooths out fluctuations</li>
+        <li>✅ Normalizes Glucose Levels: Helps maintain a healthy balance</li>
+        <li>✅ Prevents Spikes: Stops sudden glucose surges</li>
+      </ul>
+
+      <img
+        src="https://res.cloudinary.com/deocq6es3/image/upload/v1757027158/6-pack_ro4egw.png"
+        alt="Gluco 6"
+        class="product"
+      />
+    </div>
+
+    <div class="fixed-button">
+      <a
+        href="https://44587owav5giuc5cvthmivbl9f.hop.clickbank.net"
+        class="button"
+        target="_blank"
+        rel="nofollow"
+      >
+        Learn More
+      </a>
+    </div>
+
+    <div class="faq container">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>1. Is Gluco6™ right for me?</h3>
+      <p>
+        Tired of Type-2 controlling your life or worried that persistent high
+        blood sugar may turn into something worse? Then yes, Gluco6™ is right
+        for you. Gluco6™ has already provided amazing blood sugar assistance for
+        men and women in their 30s, 40, 50s and even 80s. Because it was
+        formulated based on cutting-edge science and groundbreaking ingredients,
+        Gluco6™ is engineered to rapidly assist even the most erratic blood
+        sugar levels.
+      </p>
+
+      <h3>2. What’s inside Gluco6™ ? Is it safe?</h3>
+      <p>
+        Gluco6™ is a proprietary formula inspired purely by nature. Manufactured
+        in the USA at our FDA-registered and GMP-certified facility. We use only
+        state-of-the-art machinery and insist on the strictest and most sterile
+        standards. Each ingredient is 100% plant-based, soy-free, dairy-free,
+        vegetarian and non-GMO. Gluco6™ undergoes additional third-party
+        inspections and quality control to ensure high purity and potency. There
+        have been no reported side effects, except for a chance to enjoy a
+        happier, healthier life. However, we still advise you to consult your
+        doctor to be safe, and continue taking prescribed medications until you
+        are cleared by your healthcare professional.
+      </p>
+
+      <h3>3. What is the best way to take Gluco6™ ?</h3>
+      <p>
+        Just take 1 capsule in the morning before breakfast with a glass of
+        water... you will love the results and how you'll feel as the natural
+        ingredients get to work to assist excess blood sugar throughout the
+        whole day. Pairing Gluco6™ with other supplements is safe, but be
+        cautious of other formulas high in Chromium, as Gluco6™ already provides
+        a sufficient amount.
+      </p>
+
+      <h3>
+        4. How long will it take to see results and how many bottles should I
+        order?
+      </h3>
+      <p>
+        If you’re over 40 years old or carry excess weight, Dr. Leavitt
+        recommends you take Gluco6™ consistently for at least 3 to 6 months.
+        We're all different and that's why the time it takes to see results can
+        vary. Most people start feeling a difference after the first week. In
+        our studies, the best results come when you take Gluco6™ consistently
+        for 6 months, locking in the benefits and maximizing weight loss for the
+        long term. Therefore, we strongly recommend you take advantage of our
+        best value 6 bottle discount package and enjoy free US shipping and 2
+        free bonuses as well.
+      </p>
+
+      <h3>5. What if Gluco6™ doesn’t work for me?</h3>
+      <p>
+        Every single bottle of Gluco6™ comes with our 60-day, 100% money-back
+        personal guarantee. We want you to be thrilled with your purchase, not
+        just satisfied, but you won’t know until you try this incredible formula
+        and experience the results for yourself. If you decide for any reason,
+        Gluco6™ is not for you, just return the bottles (even if empty), and
+        we’ll issue a prompt refund, no questions asked… less shipping and
+        handling fees.
+      </p>
+
+    </div>
+
+    <footer>
+      <p>
+        <a href="../privacy-policy.html" target="_blank">Privacy Policy</a> |
+        &copy; 2025 Sleep Lean. All rights reserved.
+        <a href="terms.html" target="_blank" style="color: #ff5722"
+          >Terms & Conditions</a
+        >
+      </p>
+    </footer>
+
+    <script>
+      const faqs = document.querySelectorAll(".faq h3");
+      faqs.forEach((faq) => {
+        faq.addEventListener("click", () => {
+          const p = faq.nextElementSibling;
+          p.style.display = p.style.display === "block" ? "none" : "block";
+        });
+      });
+    </script>
+  </body>
+</html>
